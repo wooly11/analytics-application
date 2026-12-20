@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+.venv/
+*.pyc
+.ipynb_checkpoints/
+
+# Node
+node_modules/
+dist/
+
+# Secrets and data
+.env
+data/raw/
+*.parquet
+*.csv
+
+# OS/editor
+.DS_Store
+.vscode/
